@@ -21,7 +21,7 @@ use Zerotoprod\DataModel\Describe;
  *
  * @see https://www.w3.org/TR/rdf11-concepts/#section-triples
  */
-final readonly class Triple
+readonly class Triple
 {
     use DataModel;
 

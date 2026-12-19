@@ -42,7 +42,7 @@ use Zerotoprod\DataModel\Describe;
  *
  * @see https://www.w3.org/TR/rdf11-concepts/#section-Graph-Literal
  */
-final readonly class Literal
+readonly class Literal
 {
     use DataModel;
 

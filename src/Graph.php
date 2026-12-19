@@ -21,7 +21,7 @@ use Zerotoprod\DataModel\Describe;
  *
  * @see https://www.w3.org/TR/rdf11-concepts/#section-rdf-graph
  */
-final readonly class Graph
+readonly class Graph
 {
     use DataModel;
 

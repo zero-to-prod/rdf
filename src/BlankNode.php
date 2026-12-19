@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Zerotoprod\Rdf;
 
+use Stringable;
 use Zerotoprod\DataModel\DataModel;
 use Zerotoprod\DataModel\Describe;
 
@@ -29,7 +30,7 @@ use Zerotoprod\DataModel\Describe;
  *
  * @see https://www.w3.org/TR/rdf11-concepts/#section-blank-nodes
  */
-final readonly class BlankNode implements \Stringable
+readonly class BlankNode implements Stringable
 {
     use DataModel;
 

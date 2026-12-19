@@ -16,7 +16,7 @@ namespace ZeroToProd\Rdf;
  * @see https://www.w3.org/TR/rdf-schema/#ch_sumclasses
  * @see https://www.w3.org/TR/rdf-schema/#ch_sumproperties
  */
-final class Vocabulary
+class Vocabulary
 {
     /** The rdf: namespace IRI (§1).
      *

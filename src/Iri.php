@@ -22,7 +22,7 @@ use Zerotoprod\DataModel\Describe;
  *
  * @see https://www.w3.org/TR/rdf11-concepts/#section-IRIs
  */
-final readonly class Iri implements \Stringable
+readonly class Iri implements \Stringable
 {
     use DataModel;
 
