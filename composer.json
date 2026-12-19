@@ -50,6 +50,6 @@
     }
   },
   "bin": [
-    "bin/rdf"
+    "bin/zero-to-prod-rdf"
   ]
 }
